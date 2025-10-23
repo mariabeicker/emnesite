@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+  .grid_1_1_1 {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.overskrift {
+  text-align: center; /* Centrerer teksten */
+  margin: 60px 0; /* Giver luft over og under */
+}
+
+.overskrift h1 {
+  font-size: 3rem; /* Stor tekst (kan justeres fx til 4rem for ekstra stort) */
+  letter-spacing: 2px; /* Giver mere luft mellem bogstaverne */
+  font-weight: 400; /* Gør teksten elegant og ikke for tung */
+  text-transform: uppercase; /* Store bogstaver for et clean udtryk */
+  color: #5a4b43; /* Sort tekst (kan ændres) */
+  line-height: 1.2; /* Strammere linjeafstand */
+}
+
+.forside {
+  text-align: center; /* Centrer teksten */
+  max-width: 600px; /* Gør teksten smal og lækker at læse */
+  margin: 0 auto 60px; /* Centrerer og giver luft under */
+  padding: 0 20px; /* Lidt luft på små skærme */
+}
+
+.forside p {
+  font-size: 1.2rem; /* Lidt større end standard tekst */
+  line-height: 1.6; /* God læsbarhed */
+  color: #5a4b43; /* En blød grå i stedet for hård sort */
+  font-weight: 300; /* Let, elegant vægt */
+}
+
+.logo2 {
+  display: block; /* Gør det muligt at centrere */
+  margin: 0 auto 20px; /* Centrer logoet og giv luft under */
+  max-width: 50px; /* Logoets max bredde (kan justeres) */
+  height: auto; /* Bevarer proportioner */
+}
+
+.forside p {
+  margin-bottom: 80px; /* Luft under teksten */
+}
+
+.forside {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 225px; /* Øget afstand under teksten */
+  padding: 0 20px;
+}
+
+.grid_1_1_1 img:hover {
+  transform: scale(1.07);
+}
+
+.logo2 {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 15%;
+  height: auto;
+}
+
+/* Responsiv til mobil bedroom html */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    margin-top: 1.5rem;
+  }
+}
+
+.category-section {
+  background-color: #f2ebe2; /* samme beige baggrund som resten */
+  padding: 3rem 0;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.category-container {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto; /* gør rækken scroll-bar hvis der er mange elementer */
+  scroll-behavior: smooth;
+  max-width: 1200px;
+  padding: 0 2rem;
+}
+
+.category-item {
+  background-color: #ddd;
+  flex: 0 0 200px; /* fast bredde på hvert kort */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.category-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.billede_tekst {
+  margin: 0;
+  padding: 0.8rem;
+  font-size: 1.1rem;
+  color: #333;
+  text-align: center;
+}
+.category-item p {
+  margin: 0.75rem 0 1rem;
+  font-family: "Georgia", serif;
+  font-size: 1rem;
+  color: #000;
+}
+
+/* Scrollbar styling (valgfrit) */
+.category-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.category-container::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap");
+.billede_1,
+.billede_2,
+.billede_3,
+.billede_4,
+.billede_5,
+.billede_6 p {
+  font-family: "Playfair Display", serif;
+  font-weight: 400; /* Tyndere vægt */
+  font-size: 1.6rem; /* Justér efter smag */
+  letter-spacing: 1px; /* Giver lidt ekstra luft mellem bogstaver */
+  text-align: center; /* Hvis du vil have den centreret */
+}
+
+.overskrift_room h1 {
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-weight: 300;
+  font-size: 3.5rem;
+  letter-spacing: 1.5px;
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+/* Responsiv */
+@media (max-width: 768px) {
+  .category-item {
+    flex: 0 0 150px;
+  }
+}
